@@ -8,7 +8,7 @@ import math
 from django.db.models import Sum, Avg
 import requests as http_requests
 from django.utils import timezone
- 
+import os
  
 class HotelListCreateView(generics.ListCreateAPIView):
     queryset = Hotel.objects.all()
